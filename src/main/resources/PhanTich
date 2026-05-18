@@ -1,0 +1,3 @@
+POST dùng để tạo mới tài nguyên, còn PUT thường dùng để cập nhật hoặc thay thế tài nguyên đã tồn tại. POST không có tính idempotent, nghĩa là gửi nhiều lần sẽ tạo ra nhiều dữ liệu mới khác nhau. Trong khi đó, PUT có tính idempotent, gửi nhiều lần cùng một dữ liệu thì kết quả vẫn không thay đổi.
+
+Trong bài này, hệ thống yêu cầu tạo mới đơn hàng và server tự sinh orderId bằng UUID, client không biết trước ID của đơn hàng
